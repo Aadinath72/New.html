@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #222;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#gameContainer {
+    background: #111;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+canvas {
+    background: #fff;
+    border: 3px solid #0f0;
+    border-radius: 5px;
+}
+
+#message {
+    text-align: center;
+    color: #0f0;
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
